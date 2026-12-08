@@ -60,6 +60,7 @@ Solutions and products that provide ready-to-use agentic payment capabilities.
 | :--- | :---------- |
 | **[TWZRD Agent Intel](https://twzrd.xyz)** | Pre-spend trust gate for Solana x402: free preflight ReadinessCard + corpus tools; paid signed V6 receipts (0.05 USDC). API/MCP: [intel.twzrd.xyz](https://intel.twzrd.xyz) · [MCP guide](https://twzrd.xyz/mcp) |
 | **[PipRail](https://github.com/piprail/piprail)** | MIT-licensed TypeScript SDK for x402 across 29 chains in 10 families. Verification runs against your own RPC node, so there is no backend and no fee in between. Ships an MCP server that gives an MCP client a budget-bound wallet. [Docs](https://docs.piprail.com) · [Chains](https://docs.piprail.com/chains/overview/) |
+| **[Scavenger Security Labs](https://api.leanupjs.org/docs)** | On-chain security audit API & Streamable HTTP MCP for agents paying over x402 v2 (Base USDC): checks EVM contracts across Base, Ethereum, BSC, and Arbitrum for EIP-3009 `transferWithAuthorization` support, proxies, blacklists, and fee-on-transfer settlement traps (`/audit/evm-hook-check`, $0.02), plus Solana SPL rug-pull risk (`/audit/solana-rug-check`, $0.05). [MCP](https://api.leanupjs.org/mcp) · [x402 Discovery](https://api.leanupjs.org/.well-known/x402.json) |
 
 ---
 
