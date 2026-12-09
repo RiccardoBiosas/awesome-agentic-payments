@@ -60,6 +60,7 @@ Solutions and products that provide ready-to-use agentic payment capabilities.
 | :--- | :---------- |
 | **[TWZRD Agent Intel](https://twzrd.xyz)** | Pre-spend trust gate for Solana x402: free preflight ReadinessCard + corpus tools; paid signed V6 receipts (0.05 USDC). API/MCP: [intel.twzrd.xyz](https://intel.twzrd.xyz) · [MCP guide](https://twzrd.xyz/mcp) |
 | **[PipRail](https://github.com/piprail/piprail)** | MIT-licensed TypeScript SDK for x402 across 29 chains in 10 families. Verification runs against your own RPC node, so there is no backend and no fee in between. Ships an MCP server that gives an MCP client a budget-bound wallet. [Docs](https://docs.piprail.com) · [Chains](https://docs.piprail.com/chains/overview/) |
+| **[OLEG x402 Verification & Security Suite](https://x402.fored.id)** | 220 live pay-per-call Base Mainnet USDC (`eip155:8453`, `$0.001–$0.10`) verification and security audit APIs (x402 v2 conformance, DNS/TLS, EVM/Solana contract risk, DevSecOps) with Bazaar discovery (`/.well-known/x402`), A2A card, and 435-tool remote MCP server (`https://x402.fored.id/mcp`). |
 
 ---
 
@@ -86,6 +87,7 @@ Frameworks and products focused on safeguarding agent identities, transactions, 
 - [SailPoint Agent Identity Security](https://www.sailpoint.com/products/agent-identity-security) — identity governance controls to authenticate, authorize, and monitor AI agents in enterprise environments.
 - [HUMAN Security Agentic Commerce Protection](https://www.humansecurity.com/platform/solutions/agentic-commerce/) — bot and fraud defense tailored to agent-driven purchasing experiences.
 - [AgentDyn (SaFo-Lab)](https://github.com/SaFo-Lab/AgentDyn) — dynamic, open-ended benchmark for evaluating prompt injection attacks against real-world agent security systems, built on top of AgentDojo with 60 open-ended user tasks and 560 injection test cases. Ships with new `shopping`, `github`, and `dailylife` suites and inherits AgentDojo's `banking`, `slack`, `travel`, and `workspace` suites — making it directly usable for stress-testing agentic payment and banking workflows (e.g., transfer authorization, account queries) against indirect prompt injection. Supports defenses including `tool_filter`, `spotlighting_with_delimiting`, `piguard_detector`, and `prompt_guard_2_detector` out of the box.
+- [mcp-pulse](https://github.com/foredstudio/mcp-pulse) — open-source Rust MCP security and observability proxy that audits tool calls, inspects schemas, and enforces policy guardrails against payment-MCP and tool-poisoning attacks.
 - **Threat Landscape** — Core risks include prompt injection that manipulates payment parameters, agent impersonation of trusted personalities, and confused-deputy abuse of MCP servers. Mitigations rely on Zero Trust architectures, Attribute-Based Access Control (ABAC), runtime intent verification, and circuit breakers for cross-protocol calls.
 - **Assurance Patterns** — Combine cryptographic mandates (AP2 VDCs, Shared Payment Tokens), Know-Your-Agent registries, and Zero-Knowledge Proofs to prove compliance without leaking sensitive data, while logging accountability trails for regulators and dispute resolution.
 
