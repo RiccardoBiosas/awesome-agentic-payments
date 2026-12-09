@@ -143,3 +143,5 @@ Documented attack techniques and real-world incidents that target AI-agentic pay
 ## 💡 Contribution
 
 Know of a great agentic payment protocol, standard, platform, or resource that isn't listed here? We welcome your contributions!
+
+- [x402.fored.id](https://x402.fored.id) - 242 pay-per-request developer, DevOps, security, and OSINT APIs settled in Base USDC via x402, with MCP (`/mcp`) and Tempo MPP (`PAY.md`) support.
