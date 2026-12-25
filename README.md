@@ -53,6 +53,7 @@ Solutions and products that provide ready-to-use agentic payment capabilities.
 
 ---
 - **[ForgeMesh](https://forgemesh.io)** — Pay-per-call APIs for agent utilities, research, media, and market intelligence, with x402 USDC payments on Base and public OpenAPI discovery.
+- [Baywick](https://www.baywick.co.uk/) — pay-per-call UK house price data by postcode district for England and Wales, from HM Land Registry. Area profile $0.05 and budget comparison across up to 25 districts $0.03, in USDC on Base via x402 v2. [OpenAPI](https://www.baywick.co.uk/openapi.json).
 
 ## 🛠️ Tools and Infrastructure
 
